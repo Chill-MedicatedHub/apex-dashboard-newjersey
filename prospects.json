@@ -1,8 +1,8 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "source": "LeafLink customer directory (/api/v2/customers/)",
   "state": "NJ",
-  "count": 308,
+  "count": 309,
   "records": [
     {
       "name": "Red Oak Dispensary - Absecon",
@@ -2268,6 +2268,17 @@
       "state": "NJ",
       "phone": "4107769894",
       "email": "brads@honorableplant.com",
+      "website": ""
+    },
+    {
+      "name": "Pine Beach Operations LLC",
+      "license": "RE000916",
+      "type": "",
+      "status": "",
+      "city": "PINE BEACH",
+      "state": "NJ",
+      "phone": "",
+      "email": "pinebeachoperations@gmail.com",
       "website": ""
     },
     {

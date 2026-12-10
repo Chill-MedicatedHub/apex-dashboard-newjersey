@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-10T02:18:23.498662+00:00",
+  "fetched_at": "2026-12-10T02:48:31.549115+00:00",
   "source": "leaflink-v2-api",
   "state": "NJ",
   "days_back": 365,
-  "orders_seen": 2139,
-  "orders_kept": 2112,
+  "orders_seen": 2140,
+  "orders_kept": 2113,
   "inventory": [
     {
       "id": "2675942",
@@ -34606,10 +34606,28 @@
       "customer_id": "2051121",
       "customer": "Canopy Crossroad LLC",
       "license": "RE000258",
+      "name": "Accounts Receivable",
+      "title": "",
+      "email": "accounting@canopycrossroad.com",
+      "phone": ""
+    },
+    {
+      "customer_id": "2051121",
+      "customer": "Canopy Crossroad LLC",
+      "license": "RE000258",
+      "name": "Ben Zeitlin",
+      "title": "Inventory",
+      "email": "ben@canopycrossroad.com",
+      "phone": "9082566045"
+    },
+    {
+      "customer_id": "2051121",
+      "customer": "Canopy Crossroad LLC",
+      "license": "RE000258",
       "name": "Andrew Zeitlin",
       "title": "CFO/Accounting",
       "email": "az@canopycrossroad.com",
-      "phone": ""
+      "phone": "9082560933"
     },
     {
       "customer_id": "2051121",
@@ -34621,13 +34639,13 @@
       "phone": "7326644022"
     },
     {
-      "customer_id": "2051121",
-      "customer": "Canopy Crossroad LLC",
-      "license": "RE000258",
-      "name": "Accounts Receivable",
-      "title": "",
-      "email": "accounting@canopycrossroad.com",
-      "phone": ""
+      "customer_id": "2051122",
+      "customer": "Casa Verde Wellness",
+      "license": "RE000881",
+      "name": "Roger Williams",
+      "title": "Managing Partner",
+      "email": "roger@casaverdenj.com",
+      "phone": "6103062341"
     },
     {
       "customer_id": "2051122",
@@ -34637,15 +34655,6 @@
       "title": "",
       "email": "dc.casaverde@gmail.com",
       "phone": "9733432322"
-    },
-    {
-      "customer_id": "2051122",
-      "customer": "Casa Verde Wellness",
-      "license": "RE000881",
-      "name": "Roger Williams",
-      "title": "Managing Partner",
-      "email": "roger@casaverdenj.com",
-      "phone": "6103062341"
     },
     {
       "customer_id": "2051122",
@@ -34705,9 +34714,9 @@
       "customer_id": "2051126",
       "customer": "Conservatory Cannabis Company",
       "license": "RE000868",
-      "name": "Jon Fleishman",
+      "name": "Margaret Buckley",
       "title": "",
-      "email": "jon@conservatorycannabis.com",
+      "email": "margaret@schoffergroup.com",
       "phone": ""
     },
     {
@@ -34732,10 +34741,19 @@
       "customer_id": "2051126",
       "customer": "Conservatory Cannabis Company",
       "license": "RE000868",
-      "name": "Margaret Buckley",
+      "name": "Jon Fleishman",
       "title": "",
-      "email": "margaret@schoffergroup.com",
+      "email": "jon@conservatorycannabis.com",
       "phone": ""
+    },
+    {
+      "customer_id": "2051128",
+      "customer": "Cottonmouth Dispensary LLC",
+      "license": "RE000055",
+      "name": "Alyssa Pizzo",
+      "title": "",
+      "email": "alyssa@getcottonmouth.com",
+      "phone": "8563123877"
     },
     {
       "customer_id": "2051128",
@@ -34756,13 +34774,13 @@
       "phone": "8563123877"
     },
     {
-      "customer_id": "2051128",
-      "customer": "Cottonmouth Dispensary LLC",
-      "license": "RE000055",
-      "name": "Alyssa Pizzo",
+      "customer_id": "2051129",
+      "customer": "Cream",
+      "license": "RE000834",
+      "name": "John Caracciola",
       "title": "",
-      "email": "alyssa@getcottonmouth.com",
-      "phone": "8563123877"
+      "email": "john@cream.online",
+      "phone": ""
     },
     {
       "customer_id": "2051129",
@@ -34772,15 +34790,6 @@
       "title": "General Manager",
       "email": "heinrich@cream.online",
       "phone": "8485009333"
-    },
-    {
-      "customer_id": "2051129",
-      "customer": "Cream",
-      "license": "RE000834",
-      "name": "John Caracciola",
-      "title": "",
-      "email": "john@cream.online",
-      "phone": ""
     },
     {
       "customer_id": "2051130",

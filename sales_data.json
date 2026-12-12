@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T15:48:37.245310+00:00",
+  "fetched_at": "2026-12-12T16:04:01.011329+00:00",
   "source": "leaflink-v2-api",
   "state": "NJ",
   "days_back": 365,
@@ -106,39 +106,6 @@
       "available": 354.0
     },
     {
-      "id": "2675943",
-      "sku": "4c7ea0182924b462594c",
-      "name": "Chill Medicated - ZERO SUGAR 100mg Grape Syrup",
-      "line": "",
-      "brand": "Chill Medicated",
-      "status": "available",
-      "inventory": 180.0,
-      "reserved": 45.0,
-      "available": 135.0
-    },
-    {
-      "id": "2675946",
-      "sku": "40fa86c05854beeda4bf",
-      "name": "Chill Medicated - ZERO SUGAR 100mg Lemon-Lime Syrup",
-      "line": "",
-      "brand": "Chill Medicated",
-      "status": "available",
-      "inventory": 191.0,
-      "reserved": 30.0,
-      "available": 161.0
-    },
-    {
-      "id": "2675945",
-      "sku": "4d55a249eae9d0c8ee86",
-      "name": "Chill Medicated - ZERO SUGAR 100mg Strawberry Syrup",
-      "line": "",
-      "brand": "Chill Medicated",
-      "status": "available",
-      "inventory": 120.0,
-      "reserved": 60.0,
-      "available": 60.0
-    },
-    {
       "id": "2675947",
       "sku": "445aa8c673b0915bc207",
       "name": "Chill Medicated - ZERO SUGAR SNOOZE Dreamberry Syrup",
@@ -148,17 +115,6 @@
       "inventory": 200.0,
       "reserved": 45.0,
       "available": 155.0
-    },
-    {
-      "id": "2675948",
-      "sku": "4b8abf85c88da4826f00",
-      "name": "Chill Medicated - ZERO SUGAR SUNRISE Orange Creme Syrup",
-      "line": "",
-      "brand": "Chill Medicated",
-      "status": "available",
-      "inventory": 314.0,
-      "reserved": 45.0,
-      "available": 269.0
     }
   ],
   "rows": [

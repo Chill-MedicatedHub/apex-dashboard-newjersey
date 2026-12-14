@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T13:48:23.197108+00:00",
+  "fetched_at": "2026-12-14T14:03:52.627664+00:00",
   "source": "leaflink-v2-api",
   "state": "NJ",
   "days_back": 365,
@@ -152,8 +152,8 @@
       "unit_price": "$12.50",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -202,8 +202,8 @@
       "unit_price": "$12.50",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -252,8 +252,8 @@
       "unit_price": "$12.50",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -302,8 +302,8 @@
       "unit_price": "$12.50",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -317,156 +317,6 @@
       "product_sku": "4e729672d1195aa95b72",
       "order_total_all_lines": true,
       "current_inventory": 773.0
-    },
-    {
-      "order_id": "29e92456-473b-4737-ac71-5e519095edb8",
-      "order_number": "US10368039",
-      "number": "29e92456-473b-4737-ac71-5e519095edb8",
-      "order_date_utc": "2026-12-11T13:25:22-05:00",
-      "order_date_utc_raw": "2026-12-11T13:25:22-05:00",
-      "order_date_localized": "2026-12-11T13:25:22-05:00",
-      "order_date_localized_raw": "2026-12-11T13:25:22-05:00",
-      "order_date": "12/11/2026",
-      "order_date_raw": "2026-12-11T13:25:22-05:00",
-      "delivery_date": "",
-      "delivery_date_raw": "",
-      "paid_date": "",
-      "buyer_name": "MPX/iAnthus - Pennsauken",
-      "buyer_license": "RE000783",
-      "buyer_state": "NJ",
-      "buyer_city": "Pennsauken",
-      "buyer_zip": "08109",
-      "product_id": 2675943,
-      "product_name": "Chill Medicated - ZERO SUGAR 100mg Grape Syrup",
-      "product_brand": "Chill Medicated",
-      "brand": "Chill Medicated",
-      "product_type": "Edibles & Ingestibles",
-      "quantity_raw": 15.0,
-      "quantity": 15.0,
-      "order_quantity": 15.0,
-      "unit_multiplier": 15,
-      "line_total_raw": 18750,
-      "line_total": "$187.50",
-      "computed_sale_price": "$12.50",
-      "product_listing_price": "$187.50",
-      "unit_price": "$12.50",
-      "discounts": 0,
-      "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
-      "batch_cost_of_goods": "",
-      "order_status": "Submitted",
-      "payment_status": "Submitted",
-      "classification": "Adult Use",
-      "sales_rep": "Peter Casey",
-      "sales_reps": "Peter Casey",
-      "sales_reps_display": "Peter Casey",
-      "payment_dates": [],
-      "is_sample": false,
-      "notes": "",
-      "product_sku": "4c7ea0182924b462594c",
-      "order_total_all_lines": true,
-      "current_inventory": 135.0
-    },
-    {
-      "order_id": "29e92456-473b-4737-ac71-5e519095edb8",
-      "order_number": "US10368039",
-      "number": "29e92456-473b-4737-ac71-5e519095edb8",
-      "order_date_utc": "2026-12-11T13:25:22-05:00",
-      "order_date_utc_raw": "2026-12-11T13:25:22-05:00",
-      "order_date_localized": "2026-12-11T13:25:22-05:00",
-      "order_date_localized_raw": "2026-12-11T13:25:22-05:00",
-      "order_date": "12/11/2026",
-      "order_date_raw": "2026-12-11T13:25:22-05:00",
-      "delivery_date": "",
-      "delivery_date_raw": "",
-      "paid_date": "",
-      "buyer_name": "MPX/iAnthus - Pennsauken",
-      "buyer_license": "RE000783",
-      "buyer_state": "NJ",
-      "buyer_city": "Pennsauken",
-      "buyer_zip": "08109",
-      "product_id": 2675946,
-      "product_name": "Chill Medicated - ZERO SUGAR 100mg Lemon-Lime Syrup",
-      "product_brand": "Chill Medicated",
-      "brand": "Chill Medicated",
-      "product_type": "Edibles & Ingestibles",
-      "quantity_raw": 15.0,
-      "quantity": 15.0,
-      "order_quantity": 15.0,
-      "unit_multiplier": 15,
-      "line_total_raw": 18750,
-      "line_total": "$187.50",
-      "computed_sale_price": "$12.50",
-      "product_listing_price": "$187.50",
-      "unit_price": "$12.50",
-      "discounts": 0,
-      "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
-      "batch_cost_of_goods": "",
-      "order_status": "Submitted",
-      "payment_status": "Submitted",
-      "classification": "Adult Use",
-      "sales_rep": "Peter Casey",
-      "sales_reps": "Peter Casey",
-      "sales_reps_display": "Peter Casey",
-      "payment_dates": [],
-      "is_sample": false,
-      "notes": "",
-      "product_sku": "40fa86c05854beeda4bf",
-      "order_total_all_lines": true,
-      "current_inventory": 161.0
-    },
-    {
-      "order_id": "29e92456-473b-4737-ac71-5e519095edb8",
-      "order_number": "US10368039",
-      "number": "29e92456-473b-4737-ac71-5e519095edb8",
-      "order_date_utc": "2026-12-11T13:25:22-05:00",
-      "order_date_utc_raw": "2026-12-11T13:25:22-05:00",
-      "order_date_localized": "2026-12-11T13:25:22-05:00",
-      "order_date_localized_raw": "2026-12-11T13:25:22-05:00",
-      "order_date": "12/11/2026",
-      "order_date_raw": "2026-12-11T13:25:22-05:00",
-      "delivery_date": "",
-      "delivery_date_raw": "",
-      "paid_date": "",
-      "buyer_name": "MPX/iAnthus - Pennsauken",
-      "buyer_license": "RE000783",
-      "buyer_state": "NJ",
-      "buyer_city": "Pennsauken",
-      "buyer_zip": "08109",
-      "product_id": 2675945,
-      "product_name": "Chill Medicated - ZERO SUGAR 100mg Strawberry Syrup",
-      "product_brand": "Chill Medicated",
-      "brand": "Chill Medicated",
-      "product_type": "Edibles & Ingestibles",
-      "quantity_raw": 15.0,
-      "quantity": 15.0,
-      "order_quantity": 15.0,
-      "unit_multiplier": 15,
-      "line_total_raw": 18750,
-      "line_total": "$187.50",
-      "computed_sale_price": "$12.50",
-      "product_listing_price": "$187.50",
-      "unit_price": "$12.50",
-      "discounts": 0,
-      "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
-      "batch_cost_of_goods": "",
-      "order_status": "Submitted",
-      "payment_status": "Submitted",
-      "classification": "Adult Use",
-      "sales_rep": "Peter Casey",
-      "sales_reps": "Peter Casey",
-      "sales_reps_display": "Peter Casey",
-      "payment_dates": [],
-      "is_sample": false,
-      "notes": "",
-      "product_sku": "4d55a249eae9d0c8ee86",
-      "order_total_all_lines": true,
-      "current_inventory": 60.0
     },
     {
       "order_id": "29e92456-473b-4737-ac71-5e519095edb8",
@@ -502,8 +352,8 @@
       "unit_price": "$15.00",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -517,56 +367,6 @@
       "product_sku": "445aa8c673b0915bc207",
       "order_total_all_lines": true,
       "current_inventory": 155.0
-    },
-    {
-      "order_id": "29e92456-473b-4737-ac71-5e519095edb8",
-      "order_number": "US10368039",
-      "number": "29e92456-473b-4737-ac71-5e519095edb8",
-      "order_date_utc": "2026-12-11T13:25:22-05:00",
-      "order_date_utc_raw": "2026-12-11T13:25:22-05:00",
-      "order_date_localized": "2026-12-11T13:25:22-05:00",
-      "order_date_localized_raw": "2026-12-11T13:25:22-05:00",
-      "order_date": "12/11/2026",
-      "order_date_raw": "2026-12-11T13:25:22-05:00",
-      "delivery_date": "",
-      "delivery_date_raw": "",
-      "paid_date": "",
-      "buyer_name": "MPX/iAnthus - Pennsauken",
-      "buyer_license": "RE000783",
-      "buyer_state": "NJ",
-      "buyer_city": "Pennsauken",
-      "buyer_zip": "08109",
-      "product_id": 2675948,
-      "product_name": "Chill Medicated - ZERO SUGAR SUNRISE Orange Creme Syrup",
-      "product_brand": "Chill Medicated",
-      "brand": "Chill Medicated",
-      "product_type": "Edibles & Ingestibles",
-      "quantity_raw": 15.0,
-      "quantity": 15.0,
-      "order_quantity": 15.0,
-      "unit_multiplier": 15,
-      "line_total_raw": 22500,
-      "line_total": "$225.00",
-      "computed_sale_price": "$15.00",
-      "product_listing_price": "$225.00",
-      "unit_price": "$15.00",
-      "discounts": 0,
-      "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
-      "batch_cost_of_goods": "",
-      "order_status": "Submitted",
-      "payment_status": "Submitted",
-      "classification": "Adult Use",
-      "sales_rep": "Peter Casey",
-      "sales_reps": "Peter Casey",
-      "sales_reps_display": "Peter Casey",
-      "payment_dates": [],
-      "is_sample": false,
-      "notes": "",
-      "product_sku": "4b8abf85c88da4826f00",
-      "order_total_all_lines": true,
-      "current_inventory": 269.0
     },
     {
       "order_id": "29e92456-473b-4737-ac71-5e519095edb8",
@@ -602,8 +402,8 @@
       "unit_price": "$35.00",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -652,8 +452,8 @@
       "unit_price": "$32.50",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -702,8 +502,8 @@
       "unit_price": "$32.50",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -752,8 +552,8 @@
       "unit_price": "$32.50",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -802,8 +602,8 @@
       "unit_price": "$18.00",
       "discounts": 0,
       "additional_discounts": 0,
-      "order_total_raw": 393465,
-      "order_balance_raw": 393465,
+      "order_total_raw": 313140,
+      "order_balance_raw": 313140,
       "batch_cost_of_goods": "",
       "order_status": "Submitted",
       "payment_status": "Submitted",
@@ -1066,7 +866,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "ca362858-945a-46da-9c35-37f3067c8971",
@@ -1116,7 +916,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "ca362858-945a-46da-9c35-37f3067c8971",
@@ -1166,7 +966,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "ca362858-945a-46da-9c35-37f3067c8971",
@@ -1266,7 +1066,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "ca362858-945a-46da-9c35-37f3067c8971",
@@ -1766,7 +1566,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "0b4e1b9d-30d7-4a9e-8bf0-87794be3ebba",
@@ -1816,7 +1616,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "0b4e1b9d-30d7-4a9e-8bf0-87794be3ebba",
@@ -1866,7 +1666,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "0b4e1b9d-30d7-4a9e-8bf0-87794be3ebba",
@@ -1966,7 +1766,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "0b4e1b9d-30d7-4a9e-8bf0-87794be3ebba",
@@ -2466,7 +2266,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "ca06a327-649f-4a3e-b6b8-0396808406e2",
@@ -2816,7 +2616,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "679ea373-7b2b-4a43-9e38-606b2574cbcc",
@@ -2866,7 +2666,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "679ea373-7b2b-4a43-9e38-606b2574cbcc",
@@ -3466,7 +3266,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "2ebe7217-eb87-46c6-9870-8bdebd6ed7cb",
@@ -3516,7 +3316,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "2ebe7217-eb87-46c6-9870-8bdebd6ed7cb",
@@ -3566,7 +3366,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "bd2a2457-5fdf-440a-9d6f-5326ff531710",
@@ -3816,7 +3616,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "bd2a2457-5fdf-440a-9d6f-5326ff531710",
@@ -3866,7 +3666,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "bd2a2457-5fdf-440a-9d6f-5326ff531710",
@@ -3916,7 +3716,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "bd2a2457-5fdf-440a-9d6f-5326ff531710",
@@ -4066,7 +3866,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "6bf4ceaa-1aec-4306-bbb2-f6da74d1a15f",
@@ -4116,7 +3916,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "6bf4ceaa-1aec-4306-bbb2-f6da74d1a15f",
@@ -4166,7 +3966,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "6bf4ceaa-1aec-4306-bbb2-f6da74d1a15f",
@@ -4216,7 +4016,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "6bf4ceaa-1aec-4306-bbb2-f6da74d1a15f",
@@ -6216,7 +6016,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "c26ee084-7c5c-4758-8262-6d9eb8e557a7",
@@ -6266,7 +6066,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "c26ee084-7c5c-4758-8262-6d9eb8e557a7",
@@ -6316,7 +6116,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "c26ee084-7c5c-4758-8262-6d9eb8e557a7",
@@ -6366,7 +6166,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "c26ee084-7c5c-4758-8262-6d9eb8e557a7",
@@ -6766,7 +6566,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "c2729d11-007d-4b2e-8186-8cff4bf297d0",
@@ -7016,7 +6816,7 @@
       "notes": "Credit applied from promo",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "bfad30c1-187e-4849-84bb-1da85acebe6f",
@@ -7116,7 +6916,7 @@
       "notes": "Credit applied from promo",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "bfad30c1-187e-4849-84bb-1da85acebe6f",
@@ -7666,7 +7466,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "57aa2061-baa9-42aa-9bcf-4800361073e7",
@@ -7716,7 +7516,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "57aa2061-baa9-42aa-9bcf-4800361073e7",
@@ -7766,7 +7566,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "57aa2061-baa9-42aa-9bcf-4800361073e7",
@@ -8116,7 +7916,7 @@
       "notes": "Please email discounted invoice to Urvesh@ohmtheory.com.",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "05cc6fd1-35d1-4b2f-a88b-2b4090f90475",
@@ -8166,7 +7966,7 @@
       "notes": "Please email discounted invoice to Urvesh@ohmtheory.com.",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "05cc6fd1-35d1-4b2f-a88b-2b4090f90475",
@@ -8516,7 +8316,7 @@
       "notes": "Approved discount per David S.  15 Samples included 100mg Cherry",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "27830b5d-53cb-453e-8a24-12472fb65ba5",
@@ -8566,7 +8366,7 @@
       "notes": "Approved discount per David S.  15 Samples included 100mg Cherry",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "27830b5d-53cb-453e-8a24-12472fb65ba5",
@@ -8616,7 +8416,7 @@
       "notes": "Approved discount per David S.  15 Samples included 100mg Cherry",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "27830b5d-53cb-453e-8a24-12472fb65ba5",
@@ -8716,7 +8516,7 @@
       "notes": "Approved discount per David S.  15 Samples included 100mg Cherry",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "27830b5d-53cb-453e-8a24-12472fb65ba5",
@@ -9316,7 +9116,7 @@
       "notes": "Order ID: US10367730 \n\n\nOrder ID: US10367745",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "d22d9be0-56f6-4391-aa6a-ee53fe0669e1",
@@ -9516,7 +9316,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "5072c815-8d63-47d4-96b7-1676fe91bbee",
@@ -9866,7 +9666,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "15d13a8b-795a-443c-924d-d5d0d22225c3",
@@ -9916,7 +9716,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "15d13a8b-795a-443c-924d-d5d0d22225c3",
@@ -10016,7 +9816,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "15d13a8b-795a-443c-924d-d5d0d22225c3",
@@ -10616,7 +10416,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "c08056a0-756e-465a-b36e-21c6402659bf",
@@ -10666,7 +10466,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "c08056a0-756e-465a-b36e-21c6402659bf",
@@ -10716,7 +10516,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "c08056a0-756e-465a-b36e-21c6402659bf",
@@ -10816,7 +10616,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "c08056a0-756e-465a-b36e-21c6402659bf",
@@ -10866,7 +10666,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "c08056a0-756e-465a-b36e-21c6402659bf",
@@ -11366,7 +11166,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "8fc6105a-feb9-40fb-a674-ff9636cb27d6",
@@ -11416,7 +11216,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "8fc6105a-feb9-40fb-a674-ff9636cb27d6",
@@ -11466,7 +11266,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "8fc6105a-feb9-40fb-a674-ff9636cb27d6",
@@ -11566,7 +11366,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "8fc6105a-feb9-40fb-a674-ff9636cb27d6",
@@ -11616,7 +11416,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "8fc6105a-feb9-40fb-a674-ff9636cb27d6",
@@ -12416,7 +12216,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "89dc272d-79fe-4c2a-b718-72ca7895526b",
@@ -12466,7 +12266,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "89dc272d-79fe-4c2a-b718-72ca7895526b",
@@ -12516,7 +12316,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "89dc272d-79fe-4c2a-b718-72ca7895526b",
@@ -12616,7 +12416,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "89dc272d-79fe-4c2a-b718-72ca7895526b",
@@ -12666,7 +12466,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "89dc272d-79fe-4c2a-b718-72ca7895526b",
@@ -12716,7 +12516,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "89dc272d-79fe-4c2a-b718-72ca7895526b",
@@ -12916,7 +12716,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "4e377e2a-3fa6-4e62-8455-7e781ff2f03d",
@@ -13066,7 +12866,7 @@
       "notes": "Order ID: US10367581 \n\n\nOrder ID: US10367582",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "4e377e2a-3fa6-4e62-8455-7e781ff2f03d",
@@ -13116,7 +12916,7 @@
       "notes": "Order ID: US10367581 \n\n\nOrder ID: US10367582",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "4e377e2a-3fa6-4e62-8455-7e781ff2f03d",
@@ -13166,7 +12966,7 @@
       "notes": "Order ID: US10367581 \n\n\nOrder ID: US10367582",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "4e377e2a-3fa6-4e62-8455-7e781ff2f03d",
@@ -13766,7 +13566,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "9f81fcb2-60fa-4f75-ab76-ca1c5324b52e",
@@ -13916,7 +13716,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "9f81fcb2-60fa-4f75-ab76-ca1c5324b52e",
@@ -13966,7 +13766,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "9f81fcb2-60fa-4f75-ab76-ca1c5324b52e",
@@ -14016,7 +13816,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "9f81fcb2-60fa-4f75-ab76-ca1c5324b52e",
@@ -14516,7 +14316,7 @@
       "notes": "will send Subzero and Maxx units once testing is back on those. Promo and Sample units included.",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "eed7ee72-5485-4ac1-a335-2c4ffc00f579",
@@ -14566,7 +14366,7 @@
       "notes": "will send Subzero and Maxx units once testing is back on those. Promo and Sample units included.",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "eed7ee72-5485-4ac1-a335-2c4ffc00f579",
@@ -14666,7 +14466,7 @@
       "notes": "will send Subzero and Maxx units once testing is back on those. Promo and Sample units included.",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "eed7ee72-5485-4ac1-a335-2c4ffc00f579",
@@ -14766,7 +14566,7 @@
       "notes": "will send Subzero and Maxx units once testing is back on those. Promo and Sample units included.",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "eed7ee72-5485-4ac1-a335-2c4ffc00f579",
@@ -15166,7 +14966,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "dbe0004e-06f7-491f-a439-07197fbc0d9d",
@@ -15216,7 +15016,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "dbe0004e-06f7-491f-a439-07197fbc0d9d",
@@ -15416,7 +15216,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "a861e354-710c-43fe-a315-5bba15a4cda5",
@@ -15466,7 +15266,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "a861e354-710c-43fe-a315-5bba15a4cda5",
@@ -16266,7 +16066,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": false,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "53ec0059-932e-48b1-8fc0-ba9d3adbd75d",
@@ -16566,7 +16366,7 @@
       "notes": "delivery asap",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "53ec0059-932e-48b1-8fc0-ba9d3adbd75d",
@@ -16816,7 +16616,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "4fbfc556-a5f9-4f5e-a1b2-2cce1f593aa4",
@@ -16866,7 +16666,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "4fbfc556-a5f9-4f5e-a1b2-2cce1f593aa4",
@@ -16916,7 +16716,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "4fbfc556-a5f9-4f5e-a1b2-2cce1f593aa4",
@@ -17166,7 +16966,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "d108d350-3579-4a26-81a5-499f3f76080b",
@@ -17216,7 +17016,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "d108d350-3579-4a26-81a5-499f3f76080b",
@@ -17266,7 +17066,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "d108d350-3579-4a26-81a5-499f3f76080b",
@@ -17316,7 +17116,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "d108d350-3579-4a26-81a5-499f3f76080b",
@@ -17816,7 +17616,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "963209af-18e9-46dc-8020-789668c4c6eb",
@@ -18116,7 +17916,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "802b5b27-9b5d-44df-ad8f-4a8cfba3a402",
@@ -18166,7 +17966,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "802b5b27-9b5d-44df-ad8f-4a8cfba3a402",
@@ -18216,7 +18016,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "802b5b27-9b5d-44df-ad8f-4a8cfba3a402",
@@ -18316,7 +18116,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "802b5b27-9b5d-44df-ad8f-4a8cfba3a402",
@@ -18616,7 +18416,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "802b5b27-9b5d-44df-ad8f-4a8cfba3a402",
@@ -19216,7 +19016,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "9c6f7418-5c4c-48c9-b8a4-4824796c0968",
@@ -19266,7 +19066,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "9c6f7418-5c4c-48c9-b8a4-4824796c0968",
@@ -19316,7 +19116,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "9c6f7418-5c4c-48c9-b8a4-4824796c0968",
@@ -19416,7 +19216,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "9c6f7418-5c4c-48c9-b8a4-4824796c0968",
@@ -19766,7 +19566,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "869cb034-b572-4bed-8538-4916727667d5",
@@ -19816,7 +19616,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "869cb034-b572-4bed-8538-4916727667d5",
@@ -19866,7 +19666,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "869cb034-b572-4bed-8538-4916727667d5",
@@ -19966,7 +19766,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "869cb034-b572-4bed-8538-4916727667d5",
@@ -20066,7 +19866,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "869cb034-b572-4bed-8538-4916727667d5",
@@ -20366,7 +20166,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "d491a36c-86c5-4666-9622-103d11e57bff",
@@ -20416,7 +20216,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "d491a36c-86c5-4666-9622-103d11e57bff",
@@ -20466,7 +20266,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "d491a36c-86c5-4666-9622-103d11e57bff",
@@ -20566,7 +20366,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "d491a36c-86c5-4666-9622-103d11e57bff",
@@ -20866,7 +20666,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "a5275730-d98f-44c4-ba4a-d82459449b70",
@@ -21266,7 +21066,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "a5275730-d98f-44c4-ba4a-d82459449b70",
@@ -21316,7 +21116,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "a5275730-d98f-44c4-ba4a-d82459449b70",
@@ -21516,7 +21316,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "4c6b3a8e-803f-4f36-9502-4cffd893b3db",
@@ -21866,7 +21666,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "4c6b3a8e-803f-4f36-9502-4cffd893b3db",
@@ -22116,7 +21916,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "2207008f-c065-47c7-86d2-7ecdde466d73",
@@ -22466,7 +22266,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "2207008f-c065-47c7-86d2-7ecdde466d73",
@@ -22716,7 +22516,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "1e6a72f5-e13c-437a-bb62-c2499240a872",
@@ -22816,7 +22616,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "1e6a72f5-e13c-437a-bb62-c2499240a872",
@@ -24216,7 +24016,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "a0341fda-449d-4c43-aea4-1d5031d5ffb2",
@@ -24366,7 +24166,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "6dca10ee-28d4-41b1-9390-b73682ae97a6",
@@ -25466,7 +25266,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "55b285ac-0c83-4969-8919-bf7063c6755a",
@@ -25516,7 +25316,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "55b285ac-0c83-4969-8919-bf7063c6755a",
@@ -25566,7 +25366,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "55b285ac-0c83-4969-8919-bf7063c6755a",
@@ -25866,7 +25666,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "7b79529e-eaa1-4ff6-99cd-838f1828b09c",
@@ -26316,7 +26116,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "5dbf30a9-c1c5-4d94-8c6b-2886e1c66c4c",
@@ -26366,7 +26166,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "5dbf30a9-c1c5-4d94-8c6b-2886e1c66c4c",
@@ -26416,7 +26216,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "5dbf30a9-c1c5-4d94-8c6b-2886e1c66c4c",
@@ -26966,7 +26766,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "bff53cd5-8af3-49f0-9199-aca01c338e78",
@@ -27016,7 +26816,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "bff53cd5-8af3-49f0-9199-aca01c338e78",
@@ -27566,7 +27366,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "0392b56a-bd05-4a94-8a5c-c4ff0c0e6f07",
@@ -27616,7 +27416,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "0392b56a-bd05-4a94-8a5c-c4ff0c0e6f07",
@@ -27666,7 +27466,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "0392b56a-bd05-4a94-8a5c-c4ff0c0e6f07",
@@ -27966,7 +27766,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "0392b56a-bd05-4a94-8a5c-c4ff0c0e6f07",
@@ -28116,7 +27916,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "3a23b357-5a30-47ff-b89c-e3f624d32dce",
@@ -28166,7 +27966,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "3a23b357-5a30-47ff-b89c-e3f624d32dce",
@@ -28216,7 +28016,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "3a23b357-5a30-47ff-b89c-e3f624d32dce",
@@ -28666,7 +28466,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "386a5612-c6ba-40dc-80e9-0b94913f8b8a",
@@ -28716,7 +28516,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "386a5612-c6ba-40dc-80e9-0b94913f8b8a",
@@ -28766,7 +28566,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "386a5612-c6ba-40dc-80e9-0b94913f8b8a",
@@ -29066,7 +28866,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "386a5612-c6ba-40dc-80e9-0b94913f8b8a",
@@ -29966,7 +29766,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "b23c1f62-b44e-4b08-9535-436eb15b5995",
@@ -30016,7 +29816,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "b23c1f62-b44e-4b08-9535-436eb15b5995",
@@ -30066,7 +29866,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "b23c1f62-b44e-4b08-9535-436eb15b5995",
@@ -30166,7 +29966,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "b23c1f62-b44e-4b08-9535-436eb15b5995",
@@ -30566,7 +30366,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "cb9193db-d0f1-41e1-b496-5cb060155c1f",
@@ -31066,7 +30866,7 @@
       "notes": "Syrups - base price $12.50 - (Regular + Zero Sugar)\nZero Sugar AM and PM price - $15.00 \nTopicals 1000:1000 - $35.00\nTopicals 500:500 - $17.50",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "1050341e-20a7-4793-bab8-061a19fdf7dd",
@@ -31116,7 +30916,7 @@
       "notes": "Syrups - base price $12.50 - (Regular + Zero Sugar)\nZero Sugar AM and PM price - $15.00 \nTopicals 1000:1000 - $35.00\nTopicals 500:500 - $17.50",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "1050341e-20a7-4793-bab8-061a19fdf7dd",
@@ -31166,7 +30966,7 @@
       "notes": "Syrups - base price $12.50 - (Regular + Zero Sugar)\nZero Sugar AM and PM price - $15.00 \nTopicals 1000:1000 - $35.00\nTopicals 500:500 - $17.50",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "1050341e-20a7-4793-bab8-061a19fdf7dd",
@@ -31266,7 +31066,7 @@
       "notes": "Syrups - base price $12.50 - (Regular + Zero Sugar)\nZero Sugar AM and PM price - $15.00 \nTopicals 1000:1000 - $35.00\nTopicals 500:500 - $17.50",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "1050341e-20a7-4793-bab8-061a19fdf7dd",
@@ -31366,7 +31166,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "3aad1262-f115-4d0c-91a9-da4d803070be",
@@ -32016,7 +31816,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "3be7956d-35fc-4172-a7f3-5d9c70adf734",
@@ -32116,7 +31916,7 @@
       "notes": "",
       "product_sku": "4b8abf85c88da4826f00",
       "order_total_all_lines": true,
-      "current_inventory": 269.0
+      "current_inventory": 314.0
     },
     {
       "order_id": "3be7956d-35fc-4172-a7f3-5d9c70adf734",
@@ -32716,7 +32516,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "55a851d3-6b62-41db-8e51-f595a4d90c74",
@@ -32766,7 +32566,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "55a851d3-6b62-41db-8e51-f595a4d90c74",
@@ -32816,7 +32616,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "55a851d3-6b62-41db-8e51-f595a4d90c74",
@@ -32916,7 +32716,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "55a851d3-6b62-41db-8e51-f595a4d90c74",
@@ -33466,7 +33266,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "52b1a9eb-0ed9-4c50-b3a6-cd6b5e89cd2d",
@@ -33516,7 +33316,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "52b1a9eb-0ed9-4c50-b3a6-cd6b5e89cd2d",
@@ -33566,7 +33366,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "52b1a9eb-0ed9-4c50-b3a6-cd6b5e89cd2d",
@@ -34116,7 +33916,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "c454e146-5231-4bcc-a2be-7ee76f5a604a",
@@ -34166,7 +33966,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "c454e146-5231-4bcc-a2be-7ee76f5a604a",
@@ -34216,7 +34016,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "c454e146-5231-4bcc-a2be-7ee76f5a604a",
@@ -34466,7 +34266,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "c454e146-5231-4bcc-a2be-7ee76f5a604a",
@@ -34766,7 +34566,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "a3ba2541-2c2a-42de-a9d5-d8a6c439d4d1",
@@ -34816,7 +34616,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "a3ba2541-2c2a-42de-a9d5-d8a6c439d4d1",
@@ -34866,7 +34666,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "a3ba2541-2c2a-42de-a9d5-d8a6c439d4d1",
@@ -35416,7 +35216,7 @@
       "notes": "",
       "product_sku": "4c7ea0182924b462594c",
       "order_total_all_lines": true,
-      "current_inventory": 135.0
+      "current_inventory": 180.0
     },
     {
       "order_id": "200920c2-6be9-403e-8b5b-33ade59768ed",
@@ -35466,7 +35266,7 @@
       "notes": "",
       "product_sku": "40fa86c05854beeda4bf",
       "order_total_all_lines": true,
-      "current_inventory": 161.0
+      "current_inventory": 191.0
     },
     {
       "order_id": "200920c2-6be9-403e-8b5b-33ade59768ed",
@@ -35516,7 +35316,7 @@
       "notes": "",
       "product_sku": "4d55a249eae9d0c8ee86",
       "order_total_all_lines": true,
-      "current_inventory": 60.0
+      "current_inventory": 120.0
     },
     {
       "order_id": "200920c2-6be9-403e-8b5b-33ade59768ed",

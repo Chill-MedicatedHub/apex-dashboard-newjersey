@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16T14:04:17.569948+00:00",
+  "fetched_at": "2026-12-16T14:18:37.993818+00:00",
   "source": "leaflink-v2-api",
   "state": "NJ",
   "days_back": 365,
@@ -35271,49 +35271,13 @@
   ],
   "contacts": [
     {
-      "customer_id": "2051124",
-      "customer": "Citi Roots LLC",
-      "license": "RE000588",
-      "name": "CITI ROOTS",
+      "customer_id": "2051226",
+      "customer": "UFORIA",
+      "license": "RE000858",
+      "name": "Bashkim Spahi",
       "title": "",
-      "email": "CitiRootsNJ@Gmail.com",
-      "phone": "9082668492"
-    },
-    {
-      "customer_id": "2051124",
-      "customer": "Citi Roots LLC",
-      "license": "RE000588",
-      "name": "Emily Harrington",
-      "title": "General Manager",
-      "email": "emily@citirootsnj.com",
-      "phone": ""
-    },
-    {
-      "customer_id": "2131143",
-      "customer": "Altius",
-      "license": "RE000216",
-      "name": "Timothy Reidy",
-      "title": "",
-      "email": "tim.reidy@altiusdispensary.com",
-      "phone": "8479860291"
-    },
-    {
-      "customer_id": "2051151",
-      "customer": "Gynsyng",
-      "license": "RE000163",
-      "name": "Matina Arianas",
-      "title": "Inventory Manager",
-      "email": "matina@gynsyng.com",
-      "phone": "5163438921"
-    },
-    {
-      "customer_id": "2051151",
-      "customer": "Gynsyng",
-      "license": "RE000163",
-      "name": "Matina Arianas",
-      "title": "",
-      "email": "matina@gynsyng.com",
-      "phone": "5163438921"
+      "email": "bashkim.spahi@gmail.com",
+      "phone": "3474553479"
     },
     {
       "customer_id": "2051108",
@@ -35323,6 +35287,24 @@
       "title": "",
       "email": "britt@apptitudeplus.com",
       "phone": "2019264165"
+    },
+    {
+      "customer_id": "2051110",
+      "customer": "Botera Harrison LLC",
+      "license": "RE000269",
+      "name": "Gina Calitri",
+      "title": "",
+      "email": "gcalitri@boteranj.com",
+      "phone": "9084810001"
+    },
+    {
+      "customer_id": "2131143",
+      "customer": "Altius",
+      "license": "RE000216",
+      "name": "Timothy Reidy",
+      "title": "",
+      "email": "tim.reidy@altiusdispensary.com",
+      "phone": "8479860291"
     },
     {
       "customer_id": "2051141",
@@ -35343,49 +35325,31 @@
       "phone": "8627460420"
     },
     {
-      "customer_id": "2051192",
-      "customer": "Peaches Garden",
-      "license": "RE000049",
-      "name": "Jon Cole",
+      "customer_id": "2051150",
+      "customer": "Green Lightning Cultivation",
+      "license": "RE000925",
+      "name": "Nick Scarpulla",
       "title": "",
-      "email": "Jon@peachesgarden.ac",
-      "phone": "6093003906"
+      "email": "Greenlightningretail@outlook.com",
+      "phone": "8568733701"
     },
     {
-      "customer_id": "2051213",
-      "customer": "Sparkology",
-      "license": "RE000936",
-      "name": "Brittany Aniska",
+      "customer_id": "2051132",
+      "customer": "Daylite Cannabis",
+      "license": "RE000021",
+      "name": "Neil Swerdlow",
       "title": "",
-      "email": "brittany@sparkology.com",
+      "email": "neil@daylitecannabis.com",
       "phone": ""
     },
     {
-      "customer_id": "2051231",
-      "customer": "Village Hoboken",
-      "license": "RE000875",
-      "name": "Yazmine Musa",
+      "customer_id": "2051132",
+      "customer": "Daylite Cannabis",
+      "license": "RE000021",
+      "name": "David Cassidy",
       "title": "",
-      "email": "yazmine@thevillagebrands.com",
-      "phone": "2019326522"
-    },
-    {
-      "customer_id": "2051190",
-      "customer": "One Green Leaf LLC",
-      "license": "RE000846",
-      "name": "Nigel Vigil",
-      "title": "",
-      "email": "nvigil@onegreenleafdispensary.com",
-      "phone": ""
-    },
-    {
-      "customer_id": "2051156",
-      "customer": "High Profile - Somerdale",
-      "license": "RE000477",
-      "name": "DJ Famosi",
-      "title": "",
-      "email": "dfamosi@c3industries.com",
-      "phone": ""
+      "email": "steve@daylitecannabis.com",
+      "phone": "8623735066"
     },
     {
       "customer_id": "2051217",
@@ -35424,31 +35388,40 @@
       "phone": "6094180094"
     },
     {
-      "customer_id": "2051150",
-      "customer": "Green Lightning Cultivation",
-      "license": "RE000925",
-      "name": "Nick Scarpulla",
+      "customer_id": "2051156",
+      "customer": "High Profile - Somerdale",
+      "license": "RE000477",
+      "name": "DJ Famosi",
       "title": "",
-      "email": "Greenlightningretail@outlook.com",
-      "phone": "8568733701"
-    },
-    {
-      "customer_id": "2051132",
-      "customer": "Daylite Cannabis",
-      "license": "RE000021",
-      "name": "Neil Swerdlow",
-      "title": "",
-      "email": "neil@daylitecannabis.com",
+      "email": "dfamosi@c3industries.com",
       "phone": ""
     },
     {
-      "customer_id": "2051132",
-      "customer": "Daylite Cannabis",
-      "license": "RE000021",
-      "name": "David Cassidy",
+      "customer_id": "2051124",
+      "customer": "Citi Roots LLC",
+      "license": "RE000588",
+      "name": "CITI ROOTS",
       "title": "",
-      "email": "steve@daylitecannabis.com",
-      "phone": "8623735066"
+      "email": "CitiRootsNJ@Gmail.com",
+      "phone": "9082668492"
+    },
+    {
+      "customer_id": "2051124",
+      "customer": "Citi Roots LLC",
+      "license": "RE000588",
+      "name": "Emily Harrington",
+      "title": "General Manager",
+      "email": "emily@citirootsnj.com",
+      "phone": ""
+    },
+    {
+      "customer_id": "2051213",
+      "customer": "Sparkology",
+      "license": "RE000936",
+      "name": "Brittany Aniska",
+      "title": "",
+      "email": "brittany@sparkology.com",
+      "phone": ""
     },
     {
       "customer_id": "2051208",
@@ -35467,6 +35440,33 @@
       "title": "",
       "email": "ceo@simplypuretrenton.com",
       "phone": "2023657310"
+    },
+    {
+      "customer_id": "2051192",
+      "customer": "Peaches Garden",
+      "license": "RE000049",
+      "name": "Jon Cole",
+      "title": "",
+      "email": "Jon@peachesgarden.ac",
+      "phone": "6093003906"
+    },
+    {
+      "customer_id": "2051174",
+      "customer": "Midnight Greens",
+      "license": "RE000486",
+      "name": "Corrin Negron",
+      "title": "Inventory",
+      "email": "cnegron@midnightgreensnj.com",
+      "phone": ""
+    },
+    {
+      "customer_id": "2051119",
+      "customer": "Canna Remedies",
+      "license": "RE000051",
+      "name": "Monica Werkheiser",
+      "title": "Head of Operations",
+      "email": "monica@cannaremediesnj.com",
+      "phone": "6103497627"
     },
     {
       "customer_id": "2051191",
@@ -35496,22 +35496,31 @@
       "phone": ""
     },
     {
-      "customer_id": "2203844",
-      "customer": "NJ Leaf Jamesburg",
-      "license": "RE001071",
-      "name": "Luke Lieberman",
-      "title": "",
-      "email": "luke@njleaf.com",
-      "phone": "9089077413"
+      "customer_id": "2051151",
+      "customer": "Gynsyng",
+      "license": "RE000163",
+      "name": "Matina Arianas",
+      "title": "Inventory Manager",
+      "email": "matina@gynsyng.com",
+      "phone": "5163438921"
     },
     {
-      "customer_id": "2051119",
-      "customer": "Canna Remedies",
-      "license": "RE000051",
-      "name": "Monica Werkheiser",
-      "title": "Head of Operations",
-      "email": "monica@cannaremediesnj.com",
-      "phone": "6103497627"
+      "customer_id": "2051151",
+      "customer": "Gynsyng",
+      "license": "RE000163",
+      "name": "Matina Arianas",
+      "title": "",
+      "email": "matina@gynsyng.com",
+      "phone": "5163438921"
+    },
+    {
+      "customer_id": "2051231",
+      "customer": "Village Hoboken",
+      "license": "RE000875",
+      "name": "Yazmine Musa",
+      "title": "",
+      "email": "yazmine@thevillagebrands.com",
+      "phone": "2019326522"
     },
     {
       "customer_id": "2051157",
@@ -35532,31 +35541,22 @@
       "phone": "6093389399"
     },
     {
-      "customer_id": "2051226",
-      "customer": "UFORIA",
-      "license": "RE000858",
-      "name": "Bashkim Spahi",
+      "customer_id": "2051190",
+      "customer": "One Green Leaf LLC",
+      "license": "RE000846",
+      "name": "Nigel Vigil",
       "title": "",
-      "email": "bashkim.spahi@gmail.com",
-      "phone": "3474553479"
-    },
-    {
-      "customer_id": "2051174",
-      "customer": "Midnight Greens",
-      "license": "RE000486",
-      "name": "Corrin Negron",
-      "title": "Inventory",
-      "email": "cnegron@midnightgreensnj.com",
+      "email": "nvigil@onegreenleafdispensary.com",
       "phone": ""
     },
     {
-      "customer_id": "2051110",
-      "customer": "Botera Harrison LLC",
-      "license": "RE000269",
-      "name": "Gina Calitri",
+      "customer_id": "2203844",
+      "customer": "NJ Leaf Jamesburg",
+      "license": "RE001071",
+      "name": "Luke Lieberman",
       "title": "",
-      "email": "gcalitri@boteranj.com",
-      "phone": "9084810001"
+      "email": "luke@njleaf.com",
+      "phone": "9089077413"
     },
     {
       "customer_id": "2051064",
@@ -36021,19 +36021,19 @@
       "customer_id": "2051113",
       "customer": "Bud It Up",
       "license": "RE000295",
-      "name": "\u200bChante Stewart",
-      "title": "",
-      "email": "cstewart@buditupnj.com",
-      "phone": ""
+      "name": "John Soares",
+      "title": "Owner",
+      "email": "jsoares@buditupnj.com",
+      "phone": "8482339344"
     },
     {
       "customer_id": "2051113",
       "customer": "Bud It Up",
       "license": "RE000295",
-      "name": "John Soares",
-      "title": "Owner",
-      "email": "jsoares@buditupnj.com",
-      "phone": "8482339344"
+      "name": "\u200bChante Stewart",
+      "title": "",
+      "email": "cstewart@buditupnj.com",
+      "phone": ""
     },
     {
       "customer_id": "2051116",
@@ -36120,6 +36120,15 @@
       "customer_id": "2051122",
       "customer": "Casa Verde Wellness",
       "license": "RE000881",
+      "name": "Annie Moulton",
+      "title": "",
+      "email": "anniem.casaverde@gmail.com",
+      "phone": "6093389205"
+    },
+    {
+      "customer_id": "2051122",
+      "customer": "Casa Verde Wellness",
+      "license": "RE000881",
       "name": "Roger Williams",
       "title": "Managing Partner",
       "email": "roger@casaverdenj.com",
@@ -36133,15 +36142,6 @@
       "title": "",
       "email": "dc.casaverde@gmail.com",
       "phone": "9733432322"
-    },
-    {
-      "customer_id": "2051122",
-      "customer": "Casa Verde Wellness",
-      "license": "RE000881",
-      "name": "Annie Moulton",
-      "title": "",
-      "email": "anniem.casaverde@gmail.com",
-      "phone": "6093389205"
     },
     {
       "customer_id": "2051122",
@@ -36228,15 +36228,6 @@
       "customer_id": "2051128",
       "customer": "Cottonmouth Dispensary LLC",
       "license": "RE000055",
-      "name": "Alyssa Pizzo",
-      "title": "",
-      "email": "alyssa@getcottonmouth.com",
-      "phone": "8563123877"
-    },
-    {
-      "customer_id": "2051128",
-      "customer": "Cottonmouth Dispensary LLC",
-      "license": "RE000055",
       "name": "Sam Mier",
       "title": "",
       "email": "sam@getcottonmouth.com",
@@ -36252,13 +36243,13 @@
       "phone": "8563123877"
     },
     {
-      "customer_id": "2051129",
-      "customer": "Cream",
-      "license": "RE000834",
-      "name": "John Caracciola",
+      "customer_id": "2051128",
+      "customer": "Cottonmouth Dispensary LLC",
+      "license": "RE000055",
+      "name": "Alyssa Pizzo",
       "title": "",
-      "email": "john@cream.online",
-      "phone": ""
+      "email": "alyssa@getcottonmouth.com",
+      "phone": "8563123877"
     },
     {
       "customer_id": "2051129",
@@ -36270,13 +36261,13 @@
       "phone": "8485009333"
     },
     {
-      "customer_id": "2051130",
-      "customer": "Dank Poet Dispensary LLC",
-      "license": "RE000499",
-      "name": "Chris Caruso",
+      "customer_id": "2051129",
+      "customer": "Cream",
+      "license": "RE000834",
+      "name": "John Caracciola",
       "title": "",
-      "email": "chriscaruso@dankpoet.com",
-      "phone": "9087637579"
+      "email": "john@cream.online",
+      "phone": ""
     },
     {
       "customer_id": "2051130",
@@ -36288,13 +36279,13 @@
       "phone": "9083999714"
     },
     {
-      "customer_id": "2113884",
-      "customer": "Dazed Cannabis",
-      "license": "RE000567",
-      "name": "Chris D",
+      "customer_id": "2051130",
+      "customer": "Dank Poet Dispensary LLC",
+      "license": "RE000499",
+      "name": "Chris Caruso",
       "title": "",
-      "email": "accounting@dazed.fun",
-      "phone": ""
+      "email": "chriscaruso@dankpoet.com",
+      "phone": "9087637579"
     },
     {
       "customer_id": "2113884",
@@ -36304,6 +36295,69 @@
       "title": "Inventory Manager",
       "email": "Njorders@dazed.fun",
       "phone": "6466708644"
+    },
+    {
+      "customer_id": "2113884",
+      "customer": "Dazed Cannabis",
+      "license": "RE000567",
+      "name": "Chris D",
+      "title": "",
+      "email": "accounting@dazed.fun",
+      "phone": ""
+    },
+    {
+      "customer_id": "2067727",
+      "customer": "DoCanna LLC",
+      "license": "RE000427",
+      "name": "Ann Henderson",
+      "title": "",
+      "email": "ann@docannadispo.com",
+      "phone": ""
+    },
+    {
+      "customer_id": "2067727",
+      "customer": "DoCanna LLC",
+      "license": "RE000427",
+      "name": "Conner Ferrante",
+      "title": "AGM",
+      "email": "cferrante@sweetspotfarms.com",
+      "phone": "9733272027"
+    },
+    {
+      "customer_id": "2067727",
+      "customer": "DoCanna LLC",
+      "license": "RE000427",
+      "name": "Rachel Ng",
+      "title": "Marketing Assistant",
+      "email": "rng@sweetspotfarms.com",
+      "phone": ""
+    },
+    {
+      "customer_id": "2067727",
+      "customer": "DoCanna LLC",
+      "license": "RE000427",
+      "name": "Christina occhipinti",
+      "title": "Operating Manager",
+      "email": "cocchipinti@sweetspotfarms.com",
+      "phone": "9733272027"
+    },
+    {
+      "customer_id": "2067727",
+      "customer": "DoCanna LLC",
+      "license": "RE000427",
+      "name": "Angel Rubbet",
+      "title": "",
+      "email": "angel@docannadispo.com",
+      "phone": "9733272027"
+    },
+    {
+      "customer_id": "2067727",
+      "customer": "DoCanna LLC",
+      "license": "RE000427",
+      "name": "Cj Brown",
+      "title": "",
+      "email": "cjbrown9020@gmail.com",
+      "phone": ""
     },
     {
       "customer_id": "2051134",
@@ -36318,19 +36372,19 @@
       "customer_id": "2075516",
       "customer": "Downtown FLWR",
       "license": "RE000725",
-      "name": "Amanda Handy",
+      "name": "Jazz Randall",
       "title": "",
-      "email": "amanda@downtownflwr.com",
-      "phone": ""
+      "email": "jazz@downtownflwr.com",
+      "phone": "7199637532"
     },
     {
       "customer_id": "2075516",
       "customer": "Downtown FLWR",
       "license": "RE000725",
-      "name": "Jazz Randall",
+      "name": "Amanda Handy",
       "title": "",
-      "email": "jazz@downtownflwr.com",
-      "phone": "7199637532"
+      "email": "amanda@downtownflwr.com",
+      "phone": ""
     },
     {
       "customer_id": "2069947",
@@ -36363,10 +36417,10 @@
       "customer_id": "2051138",
       "customer": "Elevated Herb LLC",
       "license": "RE000250",
-      "name": "Roger Martin",
+      "name": "Drew Drechsel",
       "title": "General Manager",
-      "email": "rmartin@elevated-herb.com",
-      "phone": "9732916840"
+      "email": "info@elevated-herb.com",
+      "phone": "9083035156"
     },
     {
       "customer_id": "2051138",
@@ -36381,19 +36435,10 @@
       "customer_id": "2051138",
       "customer": "Elevated Herb LLC",
       "license": "RE000250",
-      "name": "Drew Drechsel",
+      "name": "Roger Martin",
       "title": "General Manager",
-      "email": "info@elevated-herb.com",
-      "phone": "9083035156"
-    },
-    {
-      "customer_id": "2099641",
-      "customer": "Emerald Tea Supply Co.",
-      "license": "RE000241",
-      "name": "Naeem Inventory",
-      "title": "Inventory Manager",
-      "email": "inventory@emeraldteasupplycompany.com",
-      "phone": ""
+      "email": "rmartin@elevated-herb.com",
+      "phone": "9732916840"
     },
     {
       "customer_id": "2099641",
@@ -36402,6 +36447,15 @@
       "name": "Dan Fusco",
       "title": "",
       "email": "dan.fusco@emeraldteasupplycompany.com",
+      "phone": ""
+    },
+    {
+      "customer_id": "2099641",
+      "customer": "Emerald Tea Supply Co.",
+      "license": "RE000241",
+      "name": "Naeem Inventory",
+      "title": "Inventory Manager",
+      "email": "inventory@emeraldteasupplycompany.com",
       "phone": ""
     },
     {
@@ -36462,19 +36516,19 @@
       "customer_id": "2051145",
       "customer": "G2 Dispensary",
       "license": "RE000160",
-      "name": "Chris Maher",
-      "title": "Operating Manager",
-      "email": "chris@g2dispensary.com",
-      "phone": "9735922708"
+      "name": "Brad Morlino",
+      "title": "Manager",
+      "email": "brad@g2dispensary.com",
+      "phone": ""
     },
     {
       "customer_id": "2051145",
       "customer": "G2 Dispensary",
       "license": "RE000160",
-      "name": "Brad Morlino",
-      "title": "Manager",
-      "email": "brad@g2dispensary.com",
-      "phone": ""
+      "name": "Chris Maher",
+      "title": "Operating Manager",
+      "email": "chris@g2dispensary.com",
+      "phone": "9735922708"
     },
     {
       "customer_id": "2156923",
@@ -36489,19 +36543,19 @@
       "customer_id": "2161683",
       "customer": "Garden State Dispensary - Union",
       "license": "RE000017",
-      "name": "Garret Reams",
-      "title": "Regional Purchasing Manager",
-      "email": "garret.reams@ayrwellness.com",
-      "phone": ""
+      "name": "Philip Masturzo",
+      "title": "Retail Purchasing Administrator PA & NJ",
+      "email": "Philip.Masturzo@ayrwellness.com",
+      "phone": "2672698649"
     },
     {
       "customer_id": "2161683",
       "customer": "Garden State Dispensary - Union",
       "license": "RE000017",
-      "name": "Philip Masturzo",
-      "title": "Retail Purchasing Administrator PA & NJ",
-      "email": "Philip.Masturzo@ayrwellness.com",
-      "phone": "2672698649"
+      "name": "Garret Reams",
+      "title": "Regional Purchasing Manager",
+      "email": "garret.reams@ayrwellness.com",
+      "phone": ""
     },
     {
       "customer_id": "2047117",
@@ -36552,19 +36606,19 @@
       "customer_id": "2051149",
       "customer": "Got Your Six Dispensary Of New Jersey LLC.",
       "license": "RE000544",
-      "name": "Freddy Herrera",
+      "name": "SABRINA PONTORIERO",
       "title": "",
-      "email": "fherrera@gotyoursix.co",
-      "phone": ""
+      "email": "SABRINA.P@gotyoursix.co",
+      "phone": "7324442060"
     },
     {
       "customer_id": "2051149",
       "customer": "Got Your Six Dispensary Of New Jersey LLC.",
       "license": "RE000544",
-      "name": "SABRINA PONTORIERO",
+      "name": "Freddy Herrera",
       "title": "",
-      "email": "SABRINA.P@gotyoursix.co",
-      "phone": "7324442060"
+      "email": "fherrera@gotyoursix.co",
+      "phone": ""
     },
     {
       "customer_id": "2099863",
@@ -36606,19 +36660,19 @@
       "customer_id": "2106306",
       "customer": "GW LEAF DISPENSARY LLC",
       "license": "RE001011",
-      "name": "Ta-leia Newsom",
+      "name": "Nicolle Lombardi",
       "title": "",
-      "email": "Ta-leia@gwleaf.com",
-      "phone": ""
+      "email": "nicolle@gwleaf.com",
+      "phone": "2012139721"
     },
     {
       "customer_id": "2106306",
       "customer": "GW LEAF DISPENSARY LLC",
       "license": "RE001011",
-      "name": "Nicolle Lombardi",
+      "name": "Ta-leia Newsom",
       "title": "",
-      "email": "nicolle@gwleaf.com",
-      "phone": "2012139721"
+      "email": "Ta-leia@gwleaf.com",
+      "phone": ""
     },
     {
       "customer_id": "2147053",
@@ -36714,18 +36768,18 @@
       "customer_id": "2135873",
       "customer": "High Almighty",
       "license": "RE000581",
-      "name": "Chad Gonzalez",
-      "title": "billing contact",
-      "email": "Chad@growfire.co",
+      "name": "Juan Calderon",
+      "title": "",
+      "email": "",
       "phone": ""
     },
     {
       "customer_id": "2135873",
       "customer": "High Almighty",
       "license": "RE000581",
-      "name": "Juan Calderon",
-      "title": "",
-      "email": "",
+      "name": "Chad Gonzalez",
+      "title": "billing contact",
+      "email": "Chad@growfire.co",
       "phone": ""
     },
     {
@@ -36750,19 +36804,19 @@
       "customer_id": "2051161",
       "customer": "Holistic Solutions LLC",
       "license": "RE000603",
-      "name": "Deja Nickelson",
-      "title": "Operations Manager",
-      "email": "nickelsondeja@yahoo.com",
-      "phone": ""
+      "name": "Suzan Nickelson",
+      "title": "",
+      "email": "Italdaughters72@gmail.com",
+      "phone": "8566493600"
     },
     {
       "customer_id": "2051161",
       "customer": "Holistic Solutions LLC",
       "license": "RE000603",
-      "name": "Suzan Nickelson",
-      "title": "",
-      "email": "Italdaughters72@gmail.com",
-      "phone": "8566493600"
+      "name": "Deja Nickelson",
+      "title": "Operations Manager",
+      "email": "nickelsondeja@yahoo.com",
+      "phone": ""
     },
     {
       "customer_id": "2050848",
@@ -36804,19 +36858,19 @@
       "customer_id": "2047110",
       "customer": "Indigo Dispensary",
       "license": "RE000723",
-      "name": "Ivan Valencia",
+      "name": "Dan O'Leary",
       "title": "",
-      "email": "Ivan@indigodispensary.com",
-      "phone": "9172795005"
+      "email": "dan@authorizeddealernj.com",
+      "phone": ""
     },
     {
       "customer_id": "2047110",
       "customer": "Indigo Dispensary",
       "license": "RE000723",
-      "name": "Dan O'Leary",
+      "name": "Ivan Valencia",
       "title": "",
-      "email": "dan@authorizeddealernj.com",
-      "phone": ""
+      "email": "Ivan@indigodispensary.com",
+      "phone": "9172795005"
     },
     {
       "customer_id": "2113838",
@@ -36849,19 +36903,19 @@
       "customer_id": "2058366",
       "customer": "Jesters Joint Dispensary",
       "license": "RE000120",
-      "name": "Sheldon Aberman",
-      "title": "",
-      "email": "Sheldon@jestersnj.com",
-      "phone": "8488008700"
+      "name": "Matthew Group",
+      "title": "Dispensary Manager",
+      "email": "matt@jestersnj.com",
+      "phone": "6027021780"
     },
     {
       "customer_id": "2058366",
       "customer": "Jesters Joint Dispensary",
       "license": "RE000120",
-      "name": "Matthew Group",
-      "title": "Dispensary Manager",
-      "email": "matt@jestersnj.com",
-      "phone": "6027021780"
+      "name": "Sheldon Aberman",
+      "title": "",
+      "email": "Sheldon@jestersnj.com",
+      "phone": "8488008700"
     },
     {
       "customer_id": "2109726",
@@ -36876,19 +36930,19 @@
       "customer_id": "2051167",
       "customer": "Kind Kush Dispensary",
       "license": "RE000019",
-      "name": "Kyle Wildtaps",
-      "title": "Manager",
-      "email": "kwildtaps@gmail.com",
-      "phone": ""
+      "name": "Keith Dearborn",
+      "title": "",
+      "email": "kdearborn20@gmail.com",
+      "phone": "2013165708"
     },
     {
       "customer_id": "2051167",
       "customer": "Kind Kush Dispensary",
       "license": "RE000019",
-      "name": "Keith Dearborn",
-      "title": "",
-      "email": "kdearborn20@gmail.com",
-      "phone": "2013165708"
+      "name": "Kyle Wildtaps",
+      "title": "Manager",
+      "email": "kwildtaps@gmail.com",
+      "phone": ""
     },
     {
       "customer_id": "2079602",
@@ -36966,19 +37020,19 @@
       "customer_id": "2057905",
       "customer": "Main Street Dispensary",
       "license": "RE000439",
-      "name": "Josh Hantman",
-      "title": "General Manager",
-      "email": "josh@mainstreetdispensarynj.com",
-      "phone": "7733683667"
+      "name": "Kelsey McLaughlin",
+      "title": "Inventory Manager",
+      "email": "kelsey@mainstreetdispensarynj.com",
+      "phone": ""
     },
     {
       "customer_id": "2057905",
       "customer": "Main Street Dispensary",
       "license": "RE000439",
-      "name": "Kelsey McLaughlin",
-      "title": "Inventory Manager",
-      "email": "kelsey@mainstreetdispensarynj.com",
-      "phone": ""
+      "name": "Josh Hantman",
+      "title": "General Manager",
+      "email": "josh@mainstreetdispensarynj.com",
+      "phone": "7733683667"
     },
     {
       "customer_id": "2051172",
@@ -37011,19 +37065,19 @@
       "customer_id": "2051177",
       "customer": "Molly Ann Farms",
       "license": "RE000173",
-      "name": "Sean Hegarty",
+      "name": "Anaiya Anaiya",
       "title": "",
-      "email": "sean@mollyannfarms.com",
-      "phone": "9733154900"
+      "email": "Aniaya@mollyannfarms.com",
+      "phone": ""
     },
     {
       "customer_id": "2051177",
       "customer": "Molly Ann Farms",
       "license": "RE000173",
-      "name": "Anaiya Anaiya",
+      "name": "Sean Hegarty",
       "title": "",
-      "email": "Aniaya@mollyannfarms.com",
-      "phone": ""
+      "email": "sean@mollyannfarms.com",
+      "phone": "9733154900"
     },
     {
       "customer_id": "2073077",
@@ -37149,16 +37203,25 @@
       "name": "Luke Lieberman",
       "title": "",
       "email": "luke@njleaf.com",
+      "phone": ""
+    },
+    {
+      "customer_id": "2051187",
+      "customer": "Nj Leaf (North Brunswick)",
+      "license": "RE000751",
+      "name": "Luke Lieberman",
+      "title": "",
+      "email": "luke@njleaf.com",
       "phone": "9089077413"
     },
     {
       "customer_id": "2051187",
       "customer": "Nj Leaf (North Brunswick)",
       "license": "RE000751",
-      "name": "Shivani Pipalia",
-      "title": "",
-      "email": "shivani@njleaf.com",
-      "phone": "2013909711"
+      "name": "Jessica Gonzalez",
+      "title": "Manager",
+      "email": "jess@njleaf.com",
+      "phone": "7324067514"
     },
     {
       "customer_id": "2051187",
@@ -37173,28 +37236,10 @@
       "customer_id": "2051187",
       "customer": "Nj Leaf (North Brunswick)",
       "license": "RE000751",
-      "name": "Luke Lieberman",
+      "name": "Shivani Pipalia",
       "title": "",
-      "email": "luke@njleaf.com",
-      "phone": ""
-    },
-    {
-      "customer_id": "2051187",
-      "customer": "Nj Leaf (North Brunswick)",
-      "license": "RE000751",
-      "name": "Jessica Gonzalez",
-      "title": "Manager",
-      "email": "jess@njleaf.com",
-      "phone": "7324067514"
-    },
-    {
-      "customer_id": "2086690",
-      "customer": "Northeast Alternatives",
-      "license": "RE001004",
-      "name": "Cory Von Dassel",
-      "title": "Buyer",
-      "email": "cory@nealternatives.com",
-      "phone": "8603959106"
+      "email": "shivani@njleaf.com",
+      "phone": "2013909711"
     },
     {
       "customer_id": "2086690",
@@ -37206,13 +37251,13 @@
       "phone": ""
     },
     {
-      "customer_id": "2081992",
-      "customer": "OHM THEORY",
-      "license": "RE000177",
-      "name": "Digan Patel",
-      "title": "",
-      "email": "diganpatel@icloud.com",
-      "phone": "8018038802"
+      "customer_id": "2086690",
+      "customer": "Northeast Alternatives",
+      "license": "RE001004",
+      "name": "Cory Von Dassel",
+      "title": "Buyer",
+      "email": "cory@nealternatives.com",
+      "phone": "8603959106"
     },
     {
       "customer_id": "2081992",
@@ -37224,13 +37269,13 @@
       "phone": "2155549968"
     },
     {
-      "customer_id": "2140928",
-      "customer": "OTC JERSEY, LLC",
-      "license": "RE000977",
-      "name": "Noah V",
+      "customer_id": "2081992",
+      "customer": "OHM THEORY",
+      "license": "RE000177",
+      "name": "Digan Patel",
       "title": "",
-      "email": "absecon@offthechartsshop.com",
-      "phone": ""
+      "email": "diganpatel@icloud.com",
+      "phone": "8018038802"
     },
     {
       "customer_id": "2140928",
@@ -37240,6 +37285,15 @@
       "title": "Inventory Manager",
       "email": "absecon@offthechartsshop.com",
       "phone": "6093821689"
+    },
+    {
+      "customer_id": "2140928",
+      "customer": "OTC JERSEY, LLC",
+      "license": "RE000977",
+      "name": "Noah V",
+      "title": "",
+      "email": "absecon@offthechartsshop.com",
+      "phone": ""
     },
     {
       "customer_id": "2232349",
@@ -37309,7 +37363,7 @@
       "customer": "Quality Cannabliss",
       "license": "RE000575",
       "name": "Josh Boyle",
-      "title": "",
+      "title": "Quality Assurance Manager",
       "email": "josh@qualitycannabliss.com",
       "phone": ""
     },
@@ -37317,8 +37371,17 @@
       "customer_id": "2089310",
       "customer": "Quality Cannabliss",
       "license": "RE000575",
+      "name": "Richelle Boyle",
+      "title": "Founder & CEO",
+      "email": "richelle@qualitycannabliss.com",
+      "phone": "6099802002"
+    },
+    {
+      "customer_id": "2089310",
+      "customer": "Quality Cannabliss",
+      "license": "RE000575",
       "name": "Josh Boyle",
-      "title": "Quality Assurance Manager",
+      "title": "",
       "email": "josh@qualitycannabliss.com",
       "phone": ""
     },
@@ -37330,15 +37393,6 @@
       "title": "",
       "email": "marketing@qualitycannabliss.com",
       "phone": ""
-    },
-    {
-      "customer_id": "2089310",
-      "customer": "Quality Cannabliss",
-      "license": "RE000575",
-      "name": "Richelle Boyle",
-      "title": "Founder & CEO",
-      "email": "richelle@qualitycannabliss.com",
-      "phone": "6099802002"
     },
     {
       "customer_id": "2056323",
@@ -37497,6 +37551,15 @@
       "customer_id": "2051212",
       "customer": "SoulFlora",
       "license": "RE000749",
+      "name": "Jenny Bonard",
+      "title": "General Manager",
+      "email": "jennyb@soulflora.com",
+      "phone": "9732348519"
+    },
+    {
+      "customer_id": "2051212",
+      "customer": "SoulFlora",
+      "license": "RE000749",
       "name": "Jennifer Bonard",
       "title": "",
       "email": "jennyb@soulflora.com",
@@ -37512,15 +37575,6 @@
       "phone": "9738095921"
     },
     {
-      "customer_id": "2051212",
-      "customer": "SoulFlora",
-      "license": "RE000749",
-      "name": "Jenny Bonard",
-      "title": "General Manager",
-      "email": "jennyb@soulflora.com",
-      "phone": "9732348519"
-    },
-    {
       "customer_id": "2051214",
       "customer": "Spot 23 LLC",
       "license": "RE000534",
@@ -37528,60 +37582,6 @@
       "title": "",
       "email": "spot23llc@gmail.com",
       "phone": "9734094757"
-    },
-    {
-      "customer_id": "2067727",
-      "customer": "Sweet Spot Farms",
-      "license": "RE000427",
-      "name": "Christina occhipinti",
-      "title": "Operating Manager",
-      "email": "cocchipinti@sweetspotfarms.com",
-      "phone": "9733272027"
-    },
-    {
-      "customer_id": "2067727",
-      "customer": "Sweet Spot Farms",
-      "license": "RE000427",
-      "name": "Conner Ferrante",
-      "title": "AGM",
-      "email": "cferrante@sweetspotfarms.com",
-      "phone": "9733272027"
-    },
-    {
-      "customer_id": "2067727",
-      "customer": "Sweet Spot Farms",
-      "license": "RE000427",
-      "name": "Rachel Ng",
-      "title": "Marketing Assistant",
-      "email": "rng@sweetspotfarms.com",
-      "phone": ""
-    },
-    {
-      "customer_id": "2067727",
-      "customer": "Sweet Spot Farms",
-      "license": "RE000427",
-      "name": "Cj Brown",
-      "title": "",
-      "email": "cjbrown9020@gmail.com",
-      "phone": ""
-    },
-    {
-      "customer_id": "2067727",
-      "customer": "Sweet Spot Farms",
-      "license": "RE000427",
-      "name": "Angel Rubbet",
-      "title": "",
-      "email": "angel@docannadispo.com",
-      "phone": "9733272027"
-    },
-    {
-      "customer_id": "2067727",
-      "customer": "Sweet Spot Farms",
-      "license": "RE000427",
-      "name": "Ann Henderson",
-      "title": "",
-      "email": "ann@docannadispo.com",
-      "phone": ""
     },
     {
       "customer_id": "2067732",
@@ -37794,19 +37794,19 @@
       "customer_id": "2051209",
       "customer": "The Social Leaf",
       "license": "RE000649",
-      "name": "Kevin Gorsegner",
-      "title": "",
-      "email": "kevingorsegner@thesocialleaf.com",
-      "phone": "9089026043"
+      "name": "Chris Cambert",
+      "title": "Inventory Manager",
+      "email": "Christopher.Cambert@thesocialleaf.com",
+      "phone": "9087588727"
     },
     {
       "customer_id": "2051209",
       "customer": "The Social Leaf",
       "license": "RE000649",
-      "name": "Chris Cambert",
-      "title": "Inventory Manager",
-      "email": "Christopher.Cambert@thesocialleaf.com",
-      "phone": "9087588727"
+      "name": "Kevin Gorsegner",
+      "title": "",
+      "email": "kevingorsegner@thesocialleaf.com",
+      "phone": "9089026043"
     },
     {
       "customer_id": "2051209",
@@ -37938,10 +37938,10 @@
       "customer_id": "2051230",
       "customer": "Valley Wellness",
       "license": "RE000367",
-      "name": "Brandi Glynn",
+      "name": "Michael Williams",
       "title": "",
-      "email": "brandi.glynn@valleywellnessnj.com",
-      "phone": "9084296680"
+      "email": "michael.williams@valleywellnessnj.com",
+      "phone": "9086011743"
     },
     {
       "customer_id": "2051230",
@@ -37965,10 +37965,10 @@
       "customer_id": "2051230",
       "customer": "Valley Wellness",
       "license": "RE000367",
-      "name": "Michael Williams",
+      "name": "Brandi Glynn",
       "title": "",
-      "email": "michael.williams@valleywellnessnj.com",
-      "phone": "9086011743"
+      "email": "brandi.glynn@valleywellnessnj.com",
+      "phone": "9084296680"
     },
     {
       "customer_id": "2097391",
@@ -38034,15 +38034,6 @@
       "phone": ""
     },
     {
-      "customer_id": "2131393",
-      "customer": "The Retreat",
-      "license": "RE000571",
-      "name": "Alex Santiago",
-      "title": "GM",
-      "email": "asantiago@retreatnj.com",
-      "phone": ""
-    },
-    {
       "customer_id": "2148257",
       "customer": "Cannabis Connoisseurs Collective",
       "license": "RE000601",
@@ -38052,13 +38043,13 @@
       "phone": "2019182800"
     },
     {
-      "customer_id": "2205479",
-      "customer": "Star Leaf Dispensary",
-      "license": "RE001072",
-      "name": "Jessica Jimenez",
-      "title": "",
-      "email": "jjimenez@starleafdispensary.com",
-      "phone": "6093163130"
+      "customer_id": "2131393",
+      "customer": "The Retreat",
+      "license": "RE000571",
+      "name": "Alex Santiago",
+      "title": "GM",
+      "email": "asantiago@retreatnj.com",
+      "phone": ""
     },
     {
       "customer_id": "2163462",
@@ -38095,6 +38086,15 @@
       "title": "",
       "email": "greenstopwellnessjc@gmail.com",
       "phone": "2016041281"
+    },
+    {
+      "customer_id": "2205479",
+      "customer": "Star Leaf Dispensary",
+      "license": "RE001072",
+      "name": "Jessica Jimenez",
+      "title": "",
+      "email": "jjimenez@starleafdispensary.com",
+      "phone": "6093163130"
     }
   ],
   "contacts_debug": [],

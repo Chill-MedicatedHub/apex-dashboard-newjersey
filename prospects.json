@@ -2,7 +2,7 @@
   "as_of": "2026-12-16",
   "source": "LeafLink customer directory (/api/v2/customers/)",
   "state": "NJ",
-  "count": 309,
+  "count": 310,
   "records": [
     {
       "name": "Red Oak Dispensary - Absecon",
@@ -1798,6 +1798,17 @@
       "website": "https://sagedispensary.com/"
     },
     {
+      "name": "DoCanna LLC",
+      "license": "RE000427",
+      "type": "",
+      "status": "",
+      "city": "Maplewood",
+      "state": "NJ",
+      "phone": "9733272027",
+      "email": "Angel@docannadispo.com",
+      "website": "https://docannadispo.com/"
+    },
+    {
       "name": "Elevated by the CannaBoss Lady",
       "license": "RE000080",
       "type": "",
@@ -1807,17 +1818,6 @@
       "phone": "",
       "email": "jill@thecannabosslady.com",
       "website": ""
-    },
-    {
-      "name": "Sweet Spot Farms",
-      "license": "RE000427",
-      "type": "",
-      "status": "",
-      "city": "Maplewood",
-      "state": "NJ",
-      "phone": "9733272027",
-      "email": "cocchipinti@sweetspotfarms.com",
-      "website": "https://sweetspotfarms.com/"
     },
     {
       "name": "Canna Bar",
@@ -2217,7 +2217,7 @@
     },
     {
       "name": "Good Karma Dispensary",
-      "license": "RE001030",
+      "license": "RE0001030",
       "type": "",
       "status": "",
       "city": "North Plainfield",
@@ -2228,7 +2228,7 @@
     },
     {
       "name": "Good Karma Dispensary",
-      "license": "RE0001030",
+      "license": "RE001030",
       "type": "",
       "status": "",
       "city": "North Plainfield",
@@ -2379,6 +2379,17 @@
       "phone": "9087509007",
       "email": "jim@broadstreetbudsnj.com",
       "website": "https://broadstreetbudsnj.com/"
+    },
+    {
+      "name": "Pine Beach Operations",
+      "license": "000916",
+      "type": "",
+      "status": "",
+      "city": "Pine Beach",
+      "state": "NJ",
+      "phone": "",
+      "email": "",
+      "website": ""
     },
     {
       "name": "CannaVerde",

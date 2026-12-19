@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "source": "LeafLink customer directory (/api/v2/customers/)",
   "state": "NJ",
   "count": 310,
@@ -940,15 +940,15 @@
       "website": "https://www.awholdings.com/"
     },
     {
-      "name": "GW LEAF DISPENSARY LLC",
+      "name": "Indoor Treez",
       "license": "RE001011",
       "type": "",
       "status": "",
       "city": "Fort Lee",
       "state": "NJ",
       "phone": "2014292284",
-      "email": "Ta-leia@gwleaf.com",
-      "website": "https://gwleaf.com/"
+      "email": "Monique@indoortreez.net",
+      "website": "https://indoortreez.com/new-jersey/"
     },
     {
       "name": "High Almighty",
@@ -2217,7 +2217,7 @@
     },
     {
       "name": "Good Karma Dispensary",
-      "license": "RE0001030",
+      "license": "RE001030",
       "type": "",
       "status": "",
       "city": "North Plainfield",
@@ -2228,7 +2228,7 @@
     },
     {
       "name": "Good Karma Dispensary",
-      "license": "RE001030",
+      "license": "RE0001030",
       "type": "",
       "status": "",
       "city": "North Plainfield",

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T18:18:51.997773+00:00",
+  "fetched_at": "2026-12-22T18:34:07.130139+00:00",
   "source": "leaflink-v2-api",
   "state": "NJ",
   "days_back": 365,
@@ -36543,19 +36543,19 @@
       "customer_id": "2161683",
       "customer": "Garden State Dispensary - Union",
       "license": "RE000017",
-      "name": "Garret Reams",
-      "title": "Regional Purchasing Manager",
-      "email": "garret.reams@ayrwellness.com",
-      "phone": ""
+      "name": "Philip Masturzo",
+      "title": "Retail Purchasing Administrator PA & NJ",
+      "email": "Philip.Masturzo@ayrwellness.com",
+      "phone": "2672698649"
     },
     {
       "customer_id": "2161683",
       "customer": "Garden State Dispensary - Union",
       "license": "RE000017",
-      "name": "Philip Masturzo",
-      "title": "Retail Purchasing Administrator PA & NJ",
-      "email": "Philip.Masturzo@ayrwellness.com",
-      "phone": "2672698649"
+      "name": "Garret Reams",
+      "title": "Regional Purchasing Manager",
+      "email": "garret.reams@ayrwellness.com",
+      "phone": ""
     },
     {
       "customer_id": "2047117",
@@ -36687,10 +36687,10 @@
       "customer_id": "2051152",
       "customer": "Hashery",
       "license": "RE000185",
-      "name": "Haig Vartivarian",
-      "title": "General Manager",
-      "email": "haig@hasherynj.com",
-      "phone": "2013032999"
+      "name": "Len Owner",
+      "title": "",
+      "email": "len@hasherynj.com",
+      "phone": ""
     },
     {
       "customer_id": "2051152",
@@ -36705,10 +36705,10 @@
       "customer_id": "2051152",
       "customer": "Hashery",
       "license": "RE000185",
-      "name": "Len Owner",
-      "title": "",
-      "email": "len@hasherynj.com",
-      "phone": ""
+      "name": "Haig Vartivarian",
+      "title": "General Manager",
+      "email": "haig@hasherynj.com",
+      "phone": "2013032999"
     },
     {
       "customer_id": "2051154",
@@ -36828,13 +36828,22 @@
       "phone": "8588370293"
     },
     {
+      "customer_id": "2205069",
+      "customer": "Iconic Dispensary LLC",
+      "license": "RE001087",
+      "name": "Mason Creager",
+      "title": "Inventory",
+      "email": "mason@iconicidispensarynj.com",
+      "phone": "6099418071"
+    },
+    {
       "customer_id": "2047110",
       "customer": "Indigo Dispensary",
       "license": "RE000723",
-      "name": "Bluenathanoj Momongan",
-      "title": "Accounts Payable",
-      "email": "ap@indigodispensary.com",
-      "phone": "7188261111"
+      "name": "Ivan Valencia",
+      "title": "",
+      "email": "Ivan@indigodispensary.com",
+      "phone": "9172795005"
     },
     {
       "customer_id": "2047110",
@@ -36849,19 +36858,10 @@
       "customer_id": "2047110",
       "customer": "Indigo Dispensary",
       "license": "RE000723",
-      "name": "Ivan Valencia",
-      "title": "",
-      "email": "Ivan@indigodispensary.com",
-      "phone": "9172795005"
-    },
-    {
-      "customer_id": "2106306",
-      "customer": "Indoor Treez",
-      "license": "RE001011",
-      "name": "Ta-leia Newsom",
-      "title": "",
-      "email": "Ta-leia@gwleaf.com",
-      "phone": ""
+      "name": "Bluenathanoj Momongan",
+      "title": "Accounts Payable",
+      "email": "ap@indigodispensary.com",
+      "phone": "7188261111"
     },
     {
       "customer_id": "2106306",
@@ -36880,6 +36880,15 @@
       "title": "General Manager",
       "email": "Monique@indoortreez.net",
       "phone": "2014292284"
+    },
+    {
+      "customer_id": "2106306",
+      "customer": "Indoor Treez",
+      "license": "RE001011",
+      "name": "Ta-leia Newsom",
+      "title": "",
+      "email": "Ta-leia@gwleaf.com",
+      "phone": ""
     },
     {
       "customer_id": "2113838",
@@ -36912,19 +36921,19 @@
       "customer_id": "2058366",
       "customer": "Jesters Joint Dispensary",
       "license": "RE000120",
-      "name": "Matthew Group",
-      "title": "Dispensary Manager",
-      "email": "matt@jestersnj.com",
-      "phone": "6027021780"
+      "name": "Sheldon Aberman",
+      "title": "",
+      "email": "Sheldon@jestersnj.com",
+      "phone": "8488008700"
     },
     {
       "customer_id": "2058366",
       "customer": "Jesters Joint Dispensary",
       "license": "RE000120",
-      "name": "Sheldon Aberman",
-      "title": "",
-      "email": "Sheldon@jestersnj.com",
-      "phone": "8488008700"
+      "name": "Matthew Group",
+      "title": "Dispensary Manager",
+      "email": "matt@jestersnj.com",
+      "phone": "6027021780"
     },
     {
       "customer_id": "2109726",
@@ -37029,19 +37038,19 @@
       "customer_id": "2057905",
       "customer": "Main Street Dispensary",
       "license": "RE000439",
-      "name": "Kelsey McLaughlin",
-      "title": "Inventory Manager",
-      "email": "kelsey@mainstreetdispensarynj.com",
-      "phone": ""
+      "name": "Josh Hantman",
+      "title": "General Manager",
+      "email": "josh@mainstreetdispensarynj.com",
+      "phone": "7733683667"
     },
     {
       "customer_id": "2057905",
       "customer": "Main Street Dispensary",
       "license": "RE000439",
-      "name": "Josh Hantman",
-      "title": "General Manager",
-      "email": "josh@mainstreetdispensarynj.com",
-      "phone": "7733683667"
+      "name": "Kelsey McLaughlin",
+      "title": "Inventory Manager",
+      "email": "kelsey@mainstreetdispensarynj.com",
+      "phone": ""
     },
     {
       "customer_id": "2051172",

@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T18:34:07.130139+00:00",
+  "fetched_at": "2026-12-22T18:48:37.329400+00:00",
   "source": "leaflink-v2-api",
   "state": "NJ",
   "days_back": 365,
@@ -35316,12 +35316,12 @@
       "phone": ""
     },
     {
-      "customer_id": "2051132",
-      "customer": "Daylite Cannabis",
-      "license": "RE000021",
-      "name": "Neil Swerdlow",
-      "title": "",
-      "email": "neil@daylitecannabis.com",
+      "customer_id": "2051156",
+      "customer": "High Profile - Somerdale",
+      "license": "RE000477",
+      "name": "Jeff De Sane",
+      "title": "Buyer",
+      "email": "jdesane@c3industries.com",
       "phone": ""
     },
     {
@@ -35332,6 +35332,15 @@
       "title": "",
       "email": "steve@daylitecannabis.com",
       "phone": "8623735066"
+    },
+    {
+      "customer_id": "2051132",
+      "customer": "Daylite Cannabis",
+      "license": "RE000021",
+      "name": "Neil Swerdlow",
+      "title": "",
+      "email": "neil@daylitecannabis.com",
+      "phone": ""
     },
     {
       "customer_id": "2051174",

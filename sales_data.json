@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-28T21:18:57.617012+00:00",
+  "fetched_at": "2026-12-28T21:34:02.766830+00:00",
   "source": "leaflink-v2-api",
   "state": "NJ",
   "days_back": 365,
-  "orders_seen": 2161,
-  "orders_kept": 2134,
+  "orders_seen": 2162,
+  "orders_kept": 2135,
   "inventory": [
     {
       "id": "2675942",
@@ -37655,37 +37655,19 @@
       "customer_id": "2050870",
       "customer": "Test Buyer",
       "license": "M000086",
-      "name": "Austin Pavlow",
-      "title": "Sales Rep",
-      "email": "austin@eurekavapor.com",
-      "phone": "2072748854"
-    },
-    {
-      "customer_id": "2050870",
-      "customer": "Test Buyer",
-      "license": "M000086",
-      "name": "Kristen Ordonio",
-      "title": "",
-      "email": "kristen@highsman.com",
-      "phone": "9175530419"
-    },
-    {
-      "customer_id": "2050870",
-      "customer": "Test Buyer",
-      "license": "M000086",
-      "name": "Joe Barnes",
-      "title": "CEO",
-      "email": "joe@canyasa.com",
-      "phone": "3178339767"
-    },
-    {
-      "customer_id": "2050870",
-      "customer": "Test Buyer",
-      "license": "M000086",
       "name": "Steven LaGreca",
       "title": "",
       "email": "steven@mssprop.com",
       "phone": ""
+    },
+    {
+      "customer_id": "2050870",
+      "customer": "Test Buyer",
+      "license": "M000086",
+      "name": "Austin Pavlow",
+      "title": "Sales Rep",
+      "email": "austin@eurekavapor.com",
+      "phone": "2072748854"
     },
     {
       "customer_id": "2050870",
@@ -37700,10 +37682,28 @@
       "customer_id": "2050870",
       "customer": "Test Buyer",
       "license": "M000086",
+      "name": "Joe Barnes",
+      "title": "CEO",
+      "email": "joe@canyasa.com",
+      "phone": "3178339767"
+    },
+    {
+      "customer_id": "2050870",
+      "customer": "Test Buyer",
+      "license": "M000086",
       "name": "Ron Morton",
       "title": "Sales",
       "email": "ron@uptowncanna.co",
       "phone": "6096580864"
+    },
+    {
+      "customer_id": "2050870",
+      "customer": "Test Buyer",
+      "license": "M000086",
+      "name": "Kristen Ordonio",
+      "title": "",
+      "email": "kristen@highsman.com",
+      "phone": "9175530419"
     },
     {
       "customer_id": "2081954",

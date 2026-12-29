@@ -1,10 +1,10 @@
 {
-  "fetched_at": "2026-12-29T14:49:06.243392+00:00",
+  "fetched_at": "2026-12-29T15:04:27.059305+00:00",
   "source": "leaflink-v2-api",
   "state": "NJ",
   "days_back": 365,
-  "orders_seen": 2162,
-  "orders_kept": 2135,
+  "orders_seen": 2163,
+  "orders_kept": 2136,
   "inventory": [
     {
       "id": "2675942",
